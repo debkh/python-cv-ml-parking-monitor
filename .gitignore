@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and media
+data/
+
+# Generated outputs
+output/
+runs/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+
+# Local camera/spot configs
+camera_calibration.json
+spots.json
+
+# Keep distributable templates
+!camera_calibration.template.json
+!camera_calibration.8mp_102deg.heuristic.json
+!spots.template.json
